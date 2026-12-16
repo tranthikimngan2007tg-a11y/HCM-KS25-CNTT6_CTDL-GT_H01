@@ -3,7 +3,7 @@
 - **Mã đề:** 05
 - **Họ tên:Trần Thị Kim Ngân
 - **Lớp:HCM-KS25-CNTT6
-- **Link repository:**
+- **Link repository:https://github.com/tranthikimngan2007tg-a11y/HCM-KS25-CNTT6_CTDL-GT_H01
 - **Hệ điều hành (Windows/macOS):Windows
 - **Phiên bản Python (gõ `python --version`):3.14.6
 
