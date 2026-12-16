@@ -46,6 +46,7 @@ class LinkedQueue:
         else:
             self.tail.next = new_node
             self.tail = new_node
+        self._size += 1
         
 
     def dequeue(self):
@@ -55,6 +56,7 @@ class LinkedQueue:
         gia_tri = self.peek()
 
         self.head = self.head.next
+        self._size -= 1
 
         if self.head is None:
             self.tail = None
@@ -74,10 +76,23 @@ class LinkedQueue:
 
         if self.head.value == value:
             self.head = self.head.next
+            self._size -= 1
 
             if self.head is None:
                 self.tail = None
-            self._size -=1
             return True
-    
-            
+
+        prev = None
+        current = self.head
+
+        while current is not None:
+            if current.value == value:
+                prev.next = current.next
+                if current is self.tail:
+                    self.tail = prev
+                self._size -= 1
+                return True
+            prev = current
+            current = current.next
+
+        return False
