@@ -74,4 +74,10 @@ class LinkedQueue:
 
         if self.head.value == value:
             self.head = self.head.next
+
+            if self.head is None:
+                self.tail = None
+            self._size -=1
+            return True
+    
             

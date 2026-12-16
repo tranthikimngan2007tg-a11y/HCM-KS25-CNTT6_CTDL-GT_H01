@@ -22,15 +22,15 @@
 > Chấm trực tiếp trên file glowhair/hang_doi.py. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
 - [x] enqueue
-- [ ] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
-- [ ] size
+- [x] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
+- [x] size
 
 ## 4.3. Lịch hẹn có nút Hoàn tác
 
 > Chấm trực tiếp trên file glowhair/lich_hen.py.
 
-- [ ] huy_hen
-- [ ] hoan_tac
+- [x] huy_hen
+- [x] hoan_tac
 
 ## 4.4. Nút Làm lại
 
